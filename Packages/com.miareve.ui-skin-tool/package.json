@@ -1,0 +1,23 @@
+{
+  "name": "com.miareve.ui-skin-tool",
+  "version": "1.0.0",
+  "displayName": "Miareve UI Skin Tool",
+  "description": "Simple multilingual UI and skin customization tool for Unity 2022.3 LTS and newer.",
+  "unity": "2022.3",
+  "unityRelease": "0f1",
+  "author": {
+    "name": "Miareve"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Multilingual Demo",
+      "description": "Runtime language switching and skin preview sample.",
+      "path": "Samples~/BasicDemo"
+    }
+  ]
+}
+

@@ -1,0 +1,17 @@
+{
+  "name": "Miareve.UISkinTool.Editor",
+  "rootNamespace": "Miareve.UISkinTool.Editor",
+  "references": [
+    "Miareve.UISkinTool.Runtime",
+    "UnityEditor.UI"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
