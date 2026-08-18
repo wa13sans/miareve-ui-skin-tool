@@ -1,6 +1,6 @@
 # Miareve UI Skin Tool
 
-**Current version / 현재 버전 / 現在のバージョン: 1.0.1v**
+**Current version / 현재 버전 / 現在のバージョン: 1.1v**
 
 Unity 2022.3 LTS 이상 및 VCC 프로젝트를 위한 간단한 UI/Skin 커스텀 툴입니다. 한국어·영어·일본어 텍스트를 하나의 테이블에서 관리하고, 언어 변경 버튼을 누르면 씬의 UI가 즉시 갱신됩니다.
 
